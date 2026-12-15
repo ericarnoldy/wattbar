@@ -2,14 +2,9 @@
 
 A tiny macOS menu bar app that shows how many watts your charger is delivering.
 
-It sits in the menu bar as a number like `84w`. Click it for the full picture:
+It sits in the menu bar as a number like `83w`. Click it for the full picture:
 
-```
-Charger · 100 W max
-From charger: 83.7 W
-Into battery: 72.4 W · 53%
-Mac is using: 11.0 W
-```
+<img src="screenshot.png" width="277" alt="WattBar's menu: the menu bar reads 83w, and the dropdown lists the charger's 100 W rating, 82.8 W from the charger, 73.8 W into the battery at 56%, and 10.0 W used by the Mac, above the display options, Launch at Login, and Quit.">
 
 ## What the menu bar shows
 
